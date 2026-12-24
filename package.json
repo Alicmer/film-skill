@@ -1,0 +1,50 @@
+{
+  "name": "film-skill",
+  "version": "1.0.0",
+  "description": "Turn a short product description into a cinematic launch film: H.264 MP4, looping GIF, and poster PNG, rendered locally in Chinese and English.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Alicmer/film-skill.git"
+  },
+  "homepage": "https://github.com/Alicmer/film-skill",
+  "bugs": {
+    "url": "https://github.com/Alicmer/film-skill/issues"
+  },
+  "bin": {
+    "film-skill": "./bin/film-skill.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "fonts",
+    "examples",
+    "references",
+    "docs",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "render": "node ./bin/film-skill.js render",
+    "demo": "node ./scripts/demo.mjs",
+    "gallery": "node ./scripts/gallery.mjs",
+    "check": "node ./scripts/check.mjs",
+    "test": "node --test test/*.test.js && node ./scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "launch-film",
+    "trailer",
+    "animation",
+    "gif",
+    "agent-skill",
+    "ffmpeg"
+  ],
+  "dependencies": {
+    "puppeteer-core": "^24.15.0"
+  }
+}

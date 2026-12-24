@@ -1,0 +1,8 @@
+Harbor
+A local dashboard for small teams.
+
+Watch every deploy in one place
+Keep incidents next to the notes
+Share a weekly recap without a meeting
+
+CTA: Open Harbor
