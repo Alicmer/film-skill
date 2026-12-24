@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "film-skill",
+  "version": "1.0.0",
+  "description": "Turns a short product description into a cinematic launch film: H.264 MP4, looping GIF and poster PNG, rendered locally in Chinese or English.",
+  "author": { "name": "Alicmer", "url": "https://github.com/Alicmer" },
+  "repository": "https://github.com/Alicmer/film-skill",
+  "license": "MIT",
+  "keywords": ["video", "launch-film", "motion-graphics", "agent-skill", "chinese"]
+}
